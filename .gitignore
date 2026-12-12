@@ -1,0 +1,8 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+AmericanAirlines.pdf
+eb8088u20221b756.zip

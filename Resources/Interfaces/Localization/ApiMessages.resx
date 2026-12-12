@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="ValidationError" xml:space="preserve"><value>Validation error</value></data>
+  <data name="InvalidRequest" xml:space="preserve"><value>The request body is invalid or does not match the required format.</value></data>
+  <data name="ErrorTitle" xml:space="preserve"><value>Request could not be completed</value></data>
+  <data name="InternalServerError" xml:space="preserve"><value>An unexpected error occurred.</value></data>
+  <data name="AircraftNotFound" xml:space="preserve"><value>Aircraft was not found.</value></data>
+  <data name="AircraftRequiresMaintenance" xml:space="preserve"><value>Aircraft requires maintenance</value></data>
+  <data name="AircraftBusy" xml:space="preserve"><value>Aircraft is already assigned to an active flight.</value></data>
+  <data name="FlightNotFound" xml:space="preserve"><value>The dispatched flight was not found.</value></data>
+  <data name="FlightNumberAlreadyRegistered" xml:space="preserve"><value>This flight number is already registered with different details.</value></data>
+  <data name="DepartureTimeCannotBeInFuture" xml:space="preserve"><value>DepartureTime cannot be later than the current UTC time.</value></data>
+</root>
